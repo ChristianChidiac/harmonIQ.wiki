@@ -1,5 +1,5 @@
 # Contents:
-1. [What is harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki/Home/#what-is-harmoniq)
+1. [What is harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki#what-is-harmoniq)
 2. [Why use harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki/Home/#why-use-harmoniq)
 3. [Who is harmonIQ for](https://github.com/ChristianChidiac/harmonIQ/wiki/Home/#who-is-harmoniq-for)
 # What is harmonIQ:
