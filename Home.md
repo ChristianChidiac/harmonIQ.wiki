@@ -12,4 +12,4 @@ Websites such as Whisperify and StatsForSpotify utilize the Spotify web API to g
 The target audience for our web app is anyone passionate about music. harmonIQ is intended to allow people who love music to enjoy and share their passion with each other, as well as engage in quizzes uniquely tied to their own music taste.
 
 #
-If you have any questions or need further assistance, feel free to ask!
+_If you have any questions or need further assistance, feel free to ask!_
