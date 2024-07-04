@@ -58,5 +58,5 @@
 
 #
 
-_If you have any questions or want to make an addition to our User Stories page, feel free to ask!_
+_If you have any questions or would like to make an addition to our User Stories page, feel free to ask!_
 
