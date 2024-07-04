@@ -56,3 +56,7 @@
 - _User Logout Process_ (Iteration 1) - A user is done currently using harmonIQ and wishes to logout from their profile.
 	- -> The user clicks the logout button: They are redirected to the harmonIQ login page and can no longer view their profile until the log back in.
 
+#
+
+_If you have any questions or want to make an addition to our User Stories page, feel free to ask!_
+
