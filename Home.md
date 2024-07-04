@@ -1,7 +1,7 @@
 # Contents:
 1. [What is harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki#what-is-harmoniq)
-2. [Why use harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki/Home/#why-use-harmoniq)
-3. [Who is harmonIQ for](https://github.com/ChristianChidiac/harmonIQ/wiki/Home/#who-is-harmoniq-for)
+2. [Why use harmonIQ](https://github.com/ChristianChidiac/harmonIQ/wiki/#why-use-harmoniq)
+3. [Who is harmonIQ for](https://github.com/ChristianChidiac/harmonIQ/wiki/#who-is-harmoniq-for)
 # What is harmonIQ:
 harmonIQ is an innovative web application designed to provide music enthusiasts with entertainment. Users can log in with their Spotify account to access personalized quizzes based on their listening history, tracks, and library. Additionally, users can view how their quiz scores rank compared to others on a global leaderboard. On top of this, harmonIQ users can generate playlists via a communal voting system, allowing them to share their music passion with friends and family. With features like displaying user statistics, collaborative playlist creation, and generating quizzes personalized to the user, harmonIQ caters to anyone passionate about music, offering a unique platform to enjoy and celebrate their love for music.
 
