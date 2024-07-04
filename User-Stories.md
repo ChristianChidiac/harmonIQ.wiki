@@ -1,7 +1,7 @@
 # Contents:
-1. [Login Stories](https://github.com/ChristianChidiac/harmonIQ/wiki#login-stories)
-2. [Profile Stories](https://github.com/ChristianChidiac/harmonIQ/wiki#profile-stories)
-3. [Quiz Stories](https://github.com/ChristianChidiac/harmonIQ/wiki#quiz-stories)
+1. [Login Stories](https://github.com/ChristianChidiac/harmonIQ/wiki/User-Stories#login-stories)
+2. [Profile Stories](https://github.com/ChristianChidiac/harmonIQ/wiki/User-Stories#profile-stories)
+3. [Quiz Stories](https://github.com/ChristianChidiac/harmonIQ/wiki/User-Stories#quiz-stories)
 # Login Stories:
 
 - _Regular Login_ (Iteration 1) - A regular user would like to login to harmonIQ so that they can play harmonIQ quizzes. They click the "Sign in With Spotify" button and are redirected to the Spotify OAuth portal.
