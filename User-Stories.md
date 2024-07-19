@@ -46,6 +46,13 @@
 		- -> True: The administrator may see all other active users, as well as other **admin only** information by navigating to their profile page.
 		- -> False: The user list will be empty and state that their are no active users on harmonIQ.
 
+***
+- _User View, Quiz Count_ (Iteration 3) - A user would like to see their total quizzes played count to increase after they play a quiz.
+	- Has the user viewed their profile and checked their Quiz Count?
+		- -> True: The user navigates to the quiz page, plays any of the available quizzes, then returns to their profile.
+		- -> False: The user navigates to their profile to make note of their current Quiz Count **then** navigates to the quiz page, plays any of the available quizzes, then returns to their profile.
+	- The user sees that the Quiz Count integer has increased by 1.
+
 # Quiz Stories:
 
 - _Album Match Quiz_ (Iteration 1) - A user starts the Album Match Quiz, a game where they are given the artwork from a random album from their top tracks and have to pick from a few choices which is the correct album name.
